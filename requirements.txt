@@ -1,0 +1,7 @@
+allure-pytest==2.15.0
+allure-python-commons==2.15.0
+flake8==7.3.0
+pytest==8.4.1
+requests==2.32.4
+selenium==4.34.2
+webdriver-manager==4.0.2
